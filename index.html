@@ -1,0 +1,101 @@
+<!doctype html>
+<html lang="en">
+    <head>
+        <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1">
+        <title>Privacy Policy | Sealed</title>
+        <meta name="description" content="Learn how the Sealed privacy vault handles files, passwords, notes, and device permissions.">
+        <style>
+            :root {
+                color-scheme: light dark;
+                font-family: system-ui, sans-serif;
+            }
+
+            body {
+                margin: 0;
+                line-height: 1.65;
+            }
+
+            main {
+                max-width: 46rem;
+                margin: auto;
+                padding: 3rem 1.25rem;
+            }
+
+            h1, h2 {
+                line-height: 1.2;
+            }
+
+            h2 {
+                margin-top: 2rem;
+            }
+
+            a {
+                text-underline-offset: .15em;
+                overflow-wrap: anywhere;
+            }
+
+            li + li {
+                margin-top: .5rem;
+            }
+        </style>
+    </head>
+    <body>
+        <main>
+            <header>
+                <h1>Sealed Privacy Policy</h1>
+                <p>
+                    Last updated <time datetime="2026-12-13">December 13, 2026</time>
+                </p>
+                <p>
+                    This policy applies to Sealed, the personal privacy vault app, including the Android app with package name <code>com.tuushars.sealed</code>.
+                </p>
+            </header>
+            <section>
+                <h2>How Sealed handles your data</h2>
+                <p>Sealed stores your vault on your device. This release has no Sealed account, cloud backup, or sync service. The app does not send vault contents, PINs, recovery codes, or security photos to the developer. It does not include advertising or analytics SDKs.</p>
+                <ul>
+                    <li>
+                        <strong>Vault contents.</strong> Sealed processes the photos, videos, documents, passwords, and notes you choose to save. Vault files and record contents are encrypted at rest in private app storage. Encryption keys are protected using the device’s secure storage.
+                    </li>
+                    <li>
+                        <strong>PIN and recovery.</strong> Sealed stores verification information on your device to check your PIN and, if you set one up, your recovery code. It also stores failed-attempt counts and retry deadlines to limit repeated PIN guesses.
+                    </li>
+                    <li>
+                        <strong>Biometric unlock.</strong> If you enable it, Sealed asks your operating system to verify your fingerprint or face and receives the authentication result. Sealed does not receive your fingerprint or face template.
+                    </li>
+                    <li>
+                        <strong>Camera and failed-attempt photos.</strong> Sealed can use the camera when you choose to capture an import. If you separately enable failed-PIN logging and security photos and grant camera access, Sealed can attempt to take a front-camera photo after every fifth consecutive failed PIN attempt while the app is in the foreground. Attempt timestamps and saved photos stay on your device. Security photos are stored in a separate encrypted log.
+                    </li>
+                </ul>
+            </section>
+            <section>
+                <h2>Permissions and device services</h2>
+                <p>Sealed uses system pickers to access files or media you select. The operating system and any storage provider you choose in a picker handle their own services under their respective privacy policies. You can revoke camera permission in device settings and turn biometric unlock or failed-attempt logging off in Sealed. Turning a setting off does not automatically delete items already saved.</p>
+                <p>Importing creates a copy inside the vault. Your original file stays with its original provider unless you remove it separately. Sealed may create temporary local copies while importing or previewing supported files. The app is designed to clean up those temporary copies.</p>
+            </section>
+            <section>
+                <h2>Sharing and transfers</h2>
+                <p>Sealed does not sell your vault data or share it with advertisers, analytics providers, or a Sealed server. Android backup is disabled for the app. If you contact the developer, the email address and information you choose to send are used to respond to your request. Please avoid sending PINs, recovery codes, passwords, or vault files by email.</p>
+                <p>
+                    This privacy policy webpage is hosted on GitHub Pages. GitHub may log visitors’ IP addresses for security under its <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement">Privacy Statement</a>.
+                </p>
+            </section>
+            <section>
+                <h2>Retention and deletion</h2>
+                <p>
+                    Vault contents stay on your device until you delete them or erase the vault. You can delete individual items, passwords, and notes from their respective screens. Use <strong>Settings → Intruder Detection</strong> to clear failed-attempt logs and the photos stored with them. Sealed keeps up to 50 failed-attempt timestamps in the log.
+                </p>
+                <p>To remove all Sealed data, use the app’s erase option or clear the app’s storage in Android settings. Uninstalling Sealed from Android also removes its local app data. These actions do not remove original files you imported from another app or provider.</p>
+            </section>
+            <section>
+                <h2>Changes and contact</h2>
+                <p>If a future release changes how Sealed handles data, this page will be updated with the revised policy and date.</p>
+                <!-- Replace both occurrences of the placeholder with your public support email before publishing. -->
+                <p>
+                    For privacy questions, contact the Sealed developer at <a href="mailto:developer.tushar.1@gmail.com">YOUR_SUPPORT_EMAIL</a>.
+                </p>
+            </section>
+        </main>
+    </body>
+</html>
